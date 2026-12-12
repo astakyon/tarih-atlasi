@@ -71,7 +71,7 @@ function save(){localStorage.setItem(KEY,JSON.stringify(records))}
 function esc(s){return String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))}
 function yearText(y){if(y===null||y===undefined||y==='')return 'Tarihi bilinmiyor';const n=Number(y);return n<0?'MÖ '+Math.abs(n):'MS '+n}
 function visibleRecords(){const q=$('search').value.trim().toLocaleLowerCase('tr'),kind=$('kindFilter').value,year=Number($('yearSlider').value);return records.filter(r=>{const text=[r.oldName,r.nowName,r.kind,r.period,r.source].join(' ').toLocaleLowerCase('tr');const qok=!q||text.includes(q),kok=!kind||r.kind===kind;const hasDate=r.startYear!==null&&r.startYear!=='';const yOk=year===2026||!hasDate||(Number(r.startYear)<=year&&(r.endYear===null||r.endYear===''||Number(r.endYear)>=year));return qok&&kok&&yOk})}
-function popup(r){return '<div><b>'+esc(r.oldName)+'</b>'+(r.nowName?'<br>Bugünkü ad: '+esc(r.nowName):'')+'<br>'+esc(r.kind)+' · '+esc(r.period||'Tarih belirtilmemiş')+'<br><small>Konum güveni: '+esc(r.confidence)+'</small>'+(r.source?'<hr>'+esc(r.source):'')+(r.sourceUrl?'<br><a href="'+esc(r.sourceUrl)+'" target="_blank" rel="noopener">Kaynağı aç ↗</a>':'')+'</div>'}
+function popup(r){const u=/^https?:\\/\\//i.test(r.sourceUrl||'')?r.sourceUrl:'';return '<div><b>'+esc(r.oldName)+'</b>'+(r.nowName?'<br>Bugünkü ad: '+esc(r.nowName):'')+'<br>'+esc(r.kind)+' · '+esc(r.period||'Tarih belirtilmemiş')+'<br><small>Konum güveni: '+esc(r.confidence)+'</small>'+(r.source?'<hr>'+esc(r.source):'')+(u?'<br><a href="'+esc(u)+'" target="_blank" rel="noopener noreferrer">Kaynağı aç ↗</a>':'')+'</div>'}
 function render(){
  markers.forEach(m=>map.removeLayer(m));markers=[];
  const shown=visibleRecords();
