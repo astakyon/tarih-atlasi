@@ -24,4 +24,6 @@ Güncel haritada görünmeyen bir yerin terk edildiği veya yok olduğu varsayı
 
 ## Teknik sınırlar
 Bu sürüm tek sayfalı istemci prototipidir. Merkezi veritabanı, kullanıcı hesapları, çok kullanıcılı katkı, moderasyon ve kaynak doğrulama servisi henüz bağlı değildir. Leaflet ve harita altlıkları internet bağlantısı gerektirir. Tarayıcı verilerini temizlemek yerel kayıtları silebilir; düzenli JSON dışa aktarımı önerilir.
-\n\n## İlk başvuru arşivleri\n- Library of Congress Ottoman cartographic materials: https://guides.loc.gov/ottoman-turkish/maps\n- 17. yüzyıl Osmanlı İmparatorluğu haritası (LOC): https://www.loc.gov/item/2021668591/\n- 1886 Doğu Sorunu haritası (LOC): https://www.loc.gov/resource/g7420.ct003773/\n- 1899 idari harita (LOC): https://www.loc.gov/item/2007633930/\n- Wikimedia Commons 19. yüzyıl Osmanlı haritaları: https://commons.wikimedia.org/wiki/Category:19th-century_maps_of_the_Ottoman_Empire\n
+
+
+## İlk başvuru arşivleri\n- Library of Congress Ottoman cartographic materials: https://guides.loc.gov/ottoman-turkish/maps\n- 17. yüzyıl Osmanlı İmparatorluğu haritası (LOC): https://www.loc.gov/item/2021668591/\n- 1886 Doğu Sorunu haritası (LOC): https://www.loc.gov/resource/g7420.ct003773/\n- 1899 idari harita (LOC): https://www.loc.gov/item/2007633930/\n- Wikimedia Commons 19. yüzyıl Osmanlı haritaları: https://commons.wikimedia.org/wiki/Category:19th-century_maps_of_the_Ottoman_Empire\n
