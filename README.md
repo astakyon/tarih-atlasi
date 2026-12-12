@@ -4,7 +4,7 @@ Dünya çapında tarihî yerleşimleri, kültürel miras unsurlarını, tarihî 
 
 ## Neler yapabilir?
 - Dünya haritasında araştırma noktaları oluşturma; haritaya tıklayarak koordinat alma.
-- Tarihî ad, bugünkü/alternatif ad, kayıt türü, dönem, başlangıç-bitiş yılı, konum güveni ve kaynak künyesi saklama.
+- Tarihî ad, bugünkü/alternatif ad, olası modern eşleşme, yerleşimin iz durumu, kayıt türü, dönem, konum güveni ve kaynak künyesi saklama.
 - Kaynak bağlantılarını kayda ekleme.
 - Ad, dönem, kaynak ve kayıt türüne göre arama/filtreleme.
 - Zaman sürgüsüyle tarih aralığı bilinen kayıtları döneme göre görüntüleme.
