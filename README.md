@@ -1,6 +1,6 @@
 # Tarih Atlası
 
-**Güncel sürüm: v1.1.0** · [Canlı site](https://astakyon.github.io/tarih-atlasi/)
+**Güncel sürüm: v1.2.0** · [Canlı site](https://astakyon.github.io/tarih-atlasi/)
 
 Dünya çapında tarihî yerleşimleri, kültürel miras unsurlarını, tarihî haritaları ve günümüz coğrafyasını birlikte incelemek için geliştirilen açık dijital araştırma prototipi.
 
@@ -35,6 +35,15 @@ Bu sürüm tek sayfalı istemci prototipidir. Merkezi veritabanı, kullanıcı h
 İki noktayla yaklaşık hizalama ve saydamlık ayarı desteklenir; hassas coğrafi referanslandırma henüz yoktur.
 
 ## Sürüm geçmişi
+### v1.2.0 — 2026-12-13
+- Leaflet için ikinci CDN ve harita altlığı durum bildirimi.
+- Depolama hatalarında JSON dışa aktarım uyarısı.
+- Örnek kayıtları mevcut verileri silmeden yeniden ekleme.
+- Arşiv görseli yükleme durum bildirimi.
+- Playwright/Chromium tarayıcı testi ve GitHub Actions iş akışı: yedek harita, arama, kayıt ve kalıcılık.
+- JavaScript sözdizimi kontrolü başarılı; tarayıcı testi sonucu ve canlı yayın henüz doğrulanmadı.
+
+
 ### v1.1.0 — 2026-12-13
 - Harita motoru yüklenmezse bağımsız, yaklaşık kıta çizimli şematik harita; ayrıca `?offline=1` bağlantısı.
 - OSM hatalarında CARTO altlığına, CARTO hatalarında şematik haritaya geçiş.
@@ -55,6 +64,14 @@ Bu sürüm tek sayfalı istemci prototipidir. Merkezi veritabanı, kullanıcı h
 Her güncellemede site üzerindeki sürüm numarası, README güncel sürüm bilgisi ve sürüm geçmişi birlikte güncellenir. Hata düzeltmeleri PATCH, yeni uyumlu özellikler MINOR, uyumsuz büyük değişiklikler MAJOR numarasını artırır. GitHub commit mesajlarında sürüm belirtilir.
 
 ## Yol haritası
+- v1.2.0: [Otomatik tarayıcı testleri](https://github.com/astakyon/tarih-atlasi/actions) ve canlı yayın doğrulaması.
+- v1.3.0: Tarihî harita kütüphanesi.
+- v1.4.0: Harita karşılaştırma laboratuvarı.
+- v1.5.0: Tarihî yerleşim araştırmaları.
+- v1.6.0: Yapay zekâ entegrasyonu.
+- v2.0.0: Merkezi araştırma platformu.
+- v3.0.0: Küresel tarih atlası.
+
 - Hassas kontrol noktalarıyla harita referanslandırma.
 - Tarihî ve güncel yer adlarının kaynaklı eşleştirilmesi.
 - Batı Trakya pilot araştırması; coğrafyadan bağımsız veri modeli.
