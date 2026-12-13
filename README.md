@@ -1,6 +1,6 @@
 # Tarih Atlası
 
-**Güncel sürüm: v1.3.0** · [Canlı site](https://astakyon.github.io/tarih-atlasi/)
+**Güncel sürüm: v1.4.0** · [Canlı site](https://astakyon.github.io/tarih-atlasi/)
 
 Dünya çapında tarihî yerleşimleri, kültürel miras unsurlarını, tarihî haritaları ve günümüz coğrafyasını birlikte incelemek için geliştirilen açık dijital araştırma prototipi.
 
@@ -42,6 +42,13 @@ Bu sürüm tek sayfalı istemci prototipidir. Merkezi veritabanı, kullanıcı h
 - [Katkı rehberi](CONTRIBUTING.md)
 
 ## Sürüm geçmişi
+## v1.4.0 — Afin coğrafi referanslandırma
+- Görsel ve güncel harita üzerinde eş kontrol noktaları.
+- En az üç noktayla afin dönüşüm; dönüklük, ölçek ve kaydırma.
+- EPSG:3857 düzleminde RMS ve nokta hataları, JSON raporu.
+- Sayısal sentetik test başarılı; gerçek arşiv doğruluğu ve tarayıcı etkileşimi ayrıca doğrulanmalıdır.
+- Şematik yedek haritada afin görüntüleme desteklenmez.
+
 ### v1.3.0 — 2026-12-13
 - Dört koordinatlı yaklaşık hizalama, kaydırma, ölçekleme, kayıt ve JSON dışa aktarımı.
 - Teknik belgeler ve sürüm notları.
