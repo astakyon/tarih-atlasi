@@ -1,0 +1,29 @@
+name: Publish atlas release
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/release.yml', 'VERSION']
+permissions:
+  contents: write
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: npm install --no-save @playwright/test
+      - run: npx playwright install --with-deps chromium
+      - run: python3 -m http.server 8080 & npx playwright test tests/atlas.spec.cjs
+      - name: Publish prerelease
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          tag="v$(cat VERSION)"
+          if gh release view "$tag" >/dev/null 2>&1; then
+            echo "Release already exists"
+          else
+            gh release create "$tag" --target "$GITHUB_SHA" --title "$tag — Tarih Atlası" --notes-file "docs/RELEASE-$tag.md" --prerelease
+          fi
