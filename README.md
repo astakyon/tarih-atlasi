@@ -1,5 +1,7 @@
 # Tarih Atlası
 
+**Güncel sürüm: v1.0.1** · [Canlı site](https://astakyon.github.io/tarih-atlasi/)
+
 Dünya çapında tarihî yerleşimleri, kültürel miras unsurlarını, tarihî haritaları ve günümüz coğrafyasını birlikte incelemek için geliştirilen açık dijital araştırma prototipi.
 
 ## Neler yapabilir?
@@ -24,3 +26,28 @@ Güncel haritada görünmeyen bir yerin terk edildiği veya yok olduğu varsayı
 
 ## Teknik sınırlar
 Bu sürüm tek sayfalı istemci prototipidir. Merkezi veritabanı, kullanıcı hesapları, çok kullanıcılı katkı, moderasyon ve kaynak doğrulama servisi henüz bağlı değildir. Leaflet ve harita altlıkları internet bağlantısı gerektirir. Tarayıcı verilerini temizlemek yerel kayıtları silebilir; düzenli JSON dışa aktarımı önerilir.
+
+## Harita arşivi
+- [1870 dönemi Osmanlı coğrafyası (1912 atlası)](https://commons.wikimedia.org/wiki/File:Ottoman_Empire_1870.jpg)
+- [1894 Asya Osmanlı haritası](https://commons.wikimedia.org/wiki/File:Map_of_the_Asian_Ottoman_Empire.jpg)
+- [Kongre Kütüphanesi Osmanlı harita koleksiyonu](https://guides.loc.gov/ottoman-turkish/maps)
+
+İki noktayla yaklaşık hizalama ve saydamlık ayarı desteklenir; hassas coğrafi referanslandırma henüz yoktur.
+
+## Sürüm geçmişi
+### v1.0.1 — 2026-12-13
+- Haritanın başlamasını engelleyen JavaScript sözdizimi hataları düzeltildi.
+- Site başlığına ve altbilgisine sürüm numarası eklendi.
+- README ve sürüm geçmişi güncellendi.
+
+### v1.0.0 — İlk sürüm (geriye dönük adlandırma)
+- Etkileşimli dünya haritası, araştırma kayıtları, zaman filtresi, arşiv haritaları ve veri aktarımı.
+
+## Sürüm politikası
+Her güncellemede site üzerindeki sürüm numarası, README güncel sürüm bilgisi ve sürüm geçmişi birlikte güncellenir. Hata düzeltmeleri PATCH, yeni uyumlu özellikler MINOR, uyumsuz büyük değişiklikler MAJOR numarasını artırır. GitHub commit mesajlarında sürüm belirtilir.
+
+## Yol haritası
+- Hassas kontrol noktalarıyla harita referanslandırma.
+- Tarihî ve güncel yer adlarının kaynaklı eşleştirilmesi.
+- Batı Trakya pilot araştırması; coğrafyadan bağımsız veri modeli.
+- Merkezi veritabanı, kullanıcı hesapları ve katkı denetimi.
