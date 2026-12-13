@@ -1,6 +1,6 @@
 # Tarih Atlası
 
-**Güncel sürüm: v2.0.0** · [Canlı site](https://astakyon.github.io/tarih-atlasi/)
+**Güncel sürüm: v2.1.0** · [Canlı site](https://astakyon.github.io/tarih-atlasi/)
 
 Dünya çapında tarihî yerleşimleri, kültürel miras unsurlarını, tarihî haritaları ve günümüz coğrafyasını birlikte incelemek için geliştirilen açık dijital araştırma prototipi.
 
@@ -42,7 +42,7 @@ Bu sürüm tek sayfalı istemci prototipidir. Merkezi veritabanı, kullanıcı h
 - [Katkı rehberi](CONTRIBUTING.md)
 
 ## Sürüm geçmişi
-## v2.0.0 — Bulut hazırlığı ve mobil web
+## v2.1.0 — Bulut hazırlığı ve mobil web
 - PostgreSQL/PostGIS şeması ve kullanıcıya özel RLS politikaları.
 - Supabase e-posta üyelik/giriş ve isteğe bağlı yedekleme arayüzü.
 - Bulut yapılandırılmadığında yerel mod korunur.
@@ -111,10 +111,15 @@ Her güncellemede site üzerindeki sürüm numarası, README güncel sürüm bil
 - v1.4.0: Harita karşılaştırma laboratuvarı.
 - v1.5.0: Tarihî yerleşim araştırmaları.
 - v1.6.0: Yapay zekâ entegrasyonu.
-- v2.0.0: Merkezi araştırma platformu.
+- v2.1.0: Merkezi araştırma platformu.
 - v3.0.0: Küresel tarih atlası.
 
 - Hassas kontrol noktalarıyla harita referanslandırma.
 - Tarihî ve güncel yer adlarının kaynaklı eşleştirilmesi.
 - Batı Trakya pilot araştırması; coğrafyadan bağımsız veri modeli.
 - Merkezi veritabanı, kullanıcı hesapları ve katkı denetimi.
+
+## v2.1.0 — Araştırma incelemesi
+- Yönetici tarafından atanan editörler, gerekçeli karar ve onaylı katalog RPC'leri.
+- Kaynaklı yerel kaydı incelemeye gönderme arayüzü.
+- Sunucu bağlantısı ve gerçek yetki izolasyonu testi bekliyor.
