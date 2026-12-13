@@ -1,0 +1,135 @@
+{
+  "status": "unverified research candidates",
+  "records": [
+    {
+      "id": "pilot-0",
+      "oldName": "Gümülcine",
+      "nowName": "Komotini",
+      "aliases": [
+        "Κομοτηνή"
+      ],
+      "lat": 41.119,
+      "lng": 25.405,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Komotini",
+      "region": "Trakya ve çevresi",
+      "evidence": "Başlangıç araştırma adayı; tarihî arşiv belgesi ve koordinatlar bağımsız doğrulanmadı."
+    },
+    {
+      "id": "pilot-1",
+      "oldName": "İskeçe",
+      "nowName": "Xanthi",
+      "aliases": [
+        "Ξάνθη"
+      ],
+      "lat": 41.135,
+      "lng": 24.888,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Xanthi",
+      "region": "Trakya ve çevresi",
+      "evidence": "Başlangıç araştırma adayı; tarihî arşiv belgesi ve koordinatlar bağımsız doğrulanmadı."
+    },
+    {
+      "id": "pilot-2",
+      "oldName": "Dedeağaç",
+      "nowName": "Alexandroupoli",
+      "aliases": [
+        "Αλεξανδρούπολη"
+      ],
+      "lat": 40.846,
+      "lng": 25.875,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Alexandroupolis",
+      "region": "Trakya ve çevresi",
+      "evidence": "Başlangıç araştırma adayı; tarihî arşiv belgesi ve koordinatlar bağımsız doğrulanmadı."
+    },
+    {
+      "id": "pilot-3",
+      "oldName": "Selanik",
+      "nowName": "Thessaloniki",
+      "aliases": [
+        "Θεσσαλονίκη"
+      ],
+      "lat": 40.64,
+      "lng": 22.944,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Thessaloniki",
+      "region": "Trakya ve çevresi",
+      "evidence": "Başlangıç araştırma adayı; tarihî arşiv belgesi ve koordinatlar bağımsız doğrulanmadı."
+    },
+    {
+      "id": "pilot-4",
+      "oldName": "Kavala",
+      "nowName": "Kavala",
+      "aliases": [
+        "Καβάλα"
+      ],
+      "lat": 40.937,
+      "lng": 24.412,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Kavala",
+      "region": "Trakya ve çevresi",
+      "evidence": "Başlangıç araştırma adayı; tarihî arşiv belgesi ve koordinatlar bağımsız doğrulanmadı."
+    },
+    {
+      "id": "pilot-5",
+      "oldName": "Drama",
+      "nowName": "Drama",
+      "aliases": [
+        "Δράμα"
+      ],
+      "lat": 41.149,
+      "lng": 24.147,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Drama,_Greece",
+      "region": "Trakya ve çevresi",
+      "evidence": "Başlangıç araştırma adayı; tarihî arşiv belgesi ve koordinatlar bağımsız doğrulanmadı."
+    },
+    {
+      "id": "pilot-6",
+      "oldName": "Dimetoka",
+      "nowName": "Didymoteicho",
+      "aliases": [
+        "Διδυμότειχο"
+      ],
+      "lat": 41.349,
+      "lng": 26.497,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Didymoteicho",
+      "region": "Trakya ve çevresi",
+      "evidence": "Başlangıç araştırma adayı; tarihî arşiv belgesi ve koordinatlar bağımsız doğrulanmadı."
+    },
+    {
+      "id": "pilot-7",
+      "oldName": "Sofulu",
+      "nowName": "Soufli",
+      "aliases": [
+        "Σουφλί"
+      ],
+      "lat": 41.191,
+      "lng": 26.299,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Soufli",
+      "region": "Trakya ve çevresi",
+      "evidence": "Başlangıç araştırma adayı; tarihî arşiv belgesi ve koordinatlar bağımsız doğrulanmadı."
+    },
+    {
+      "id": "pilot-8",
+      "oldName": "Ferecik",
+      "nowName": "Feres",
+      "aliases": [
+        "Φέρες"
+      ],
+      "lat": 40.894,
+      "lng": 26.173,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Feres,_Evros",
+      "region": "Trakya ve çevresi",
+      "evidence": "Başlangıç araştırma adayı; tarihî arşiv belgesi ve koordinatlar bağımsız doğrulanmadı."
+    },
+    {
+      "id": "pilot-9",
+      "oldName": "Edirne",
+      "nowName": "Edirne",
+      "aliases": [
+        "Αδριανούπολη"
+      ],
+      "lat": 41.677,
+      "lng": 26.555,
+      "sourceUrl": "https://en.wikipedia.org/wiki/Edirne",
+      "region": "Trakya ve çevresi",
+      "evidence": "Başlangıç araştırma adayı; tarihî arşiv belgesi ve koordinatlar bağımsız doğrulanmadı."
+    }
+  ]
+}
