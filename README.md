@@ -1,6 +1,6 @@
 # Tarih Atlası
 
-**Güncel sürüm: v1.0.1** · [Canlı site](https://astakyon.github.io/tarih-atlasi/)
+**Güncel sürüm: v1.1.0** · [Canlı site](https://astakyon.github.io/tarih-atlasi/)
 
 Dünya çapında tarihî yerleşimleri, kültürel miras unsurlarını, tarihî haritaları ve günümüz coğrafyasını birlikte incelemek için geliştirilen açık dijital araştırma prototipi.
 
@@ -35,6 +35,14 @@ Bu sürüm tek sayfalı istemci prototipidir. Merkezi veritabanı, kullanıcı h
 İki noktayla yaklaşık hizalama ve saydamlık ayarı desteklenir; hassas coğrafi referanslandırma henüz yoktur.
 
 ## Sürüm geçmişi
+### v1.1.0 — 2026-12-13
+- Harita motoru yüklenmezse bağımsız, yaklaşık kıta çizimli şematik harita; ayrıca `?offline=1` bağlantısı.
+- OSM hatalarında CARTO altlığına, CARTO hatalarında şematik haritaya geçiş.
+- Yeni tarayıcılarda beş örnek yerleşim kaydı ve doldurulmuş örnek form.
+- Batı Trakya ve Anadolu örnek görünüm düğmeleri.
+- JavaScript sözdizimi kontrol edildi; canlı tarayıcı ve arşiv görselleri henüz doğrulanmadı.
+
+
 ### v1.0.1 — 2026-12-13
 - Haritanın başlamasını engelleyen JavaScript sözdizimi hataları düzeltildi.
 - Site başlığına ve altbilgisine sürüm numarası eklendi.
